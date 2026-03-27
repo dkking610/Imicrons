@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>imicrons — Software Internship Program | Krishnankovil</title>
+    <meta name="description" content="Accelerate your career with job-oriented software internships. 1-6 months practical training with real industry projects at imicrons, Krishnankovil.">
+    <!-- Premium Typography: Space Grotesk & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <!-- Island Layout Hero matching Forma Studio Clone -->
+    <div class="hero-island">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+
+        <!-- Navigation (Inside Island) -->
+        <header class="navbar transparent" id="header">
+            <div class="nav-container">
+                <a href="#" class="brand text-white">
+                    <img src="./Logo%20Full.png" alt="imicrons Logo" class="brand-logo">
+                </a>
+                
+                <div class="nav-pill-wrapper desktop-only">
+                    <nav class="nav-links text-white">
+                        <a href="#home">Home</a>
+                        <a href="#programs">Programs</a>
+                        <a href="#why-us">Why Us</a>
+                        <a href="#reviews">Reviews</a>
+                        <a href="#contact">Contact</a>
+                    </nav>
+                    <a href="#register" class="btn-nav-dark">Apply Now</a>
+                </div>
+                
+                <button class="mobile-toggle mobile-only text-white" id="mobile-toggle" aria-label="Toggle Menu">
+                    <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round"/>
+                    </svg>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div class="mobile-menu" id="mobile-menu">
+                <a href="#home">Home</a>
+                <a href="#programs">Programs</a>
+                <a href="#why-us">Why Us</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#contact">Contact</a>
+                <a href="#register" class="btn btn-primary">Apply Now ↗</a>
+            </div>
+        </header>
+
+        <section class="hero script-reveal" id="home">
+            <div class="hero-wrapper grid-2">
+                
+                <!-- Left Side: Typography -->
+                <div class="hero-left">
+                    <div class="badge glass-badge fade-up">
+                        <span class="dot" style="background: var(--color-accent); border: none;"></span> 
+                        Registrations Open — Limited Seats
+                    </div>
+
+                    <h1 class="huge-title fade-up-delay text-white">
+                        Accelerate Your<br>
+                        <span class="text-accent">Career</span> with Job-Oriented<br>
+                        <span class="text-accent">Internships.</span>
+                    </h1>
+
+                    <p class="hero-subtitle fade-up-delay-2 text-white-muted" style="max-width: 500px;">
+                        1 to 6 months of practical, hands-on training with real industry projects. Get job-ready with expert mentorship and placement support.
+                    </p>
+                </div>
+
+                <!-- Right Side: Details & Overlays -->
+                <div class="hero-right desktop-only">
+                    <div class="time-block fade-up-delay-3 text-white">
+                        <div class="time-label">LOCAL TIME: <span id="current-time">12:30</span></div>
+                        <div class="phone-label">+91 9524888294</div>
+                    </div>
+
+                    <div class="social-h-stack fade-up-delay-3">
+                        <a href="https://www.facebook.com/profile.php?id=61577651405456" target="_blank" class="social-icon">f</a>
+                        <a href="https://linkedin.com/company/imicrons" target="_blank" class="social-icon">in</a>
+                        <a href="https://instagram.com/imicrons" target="_blank" class="social-icon">ig</a>
+                    </div>
+                    
+                    <div class="glass-photo-card fade-up-delay-3">
+                        <div class="glass-inset" id="social-feed-container">
+                            <!-- JS will inject rotating social posts here -->
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </div> <!-- End Hero Island -->
+
+    <main>
+        <!-- Scrolling Marquee Decor -->
+        <div class="marquee banner-bottom script-reveal fade-up-delay-3">
+            <div class="marquee-track">
+                <span>IMICRONS</span>
+                <span class="accent-dot">•</span>
+                <span>CAREERS</span>
+                <span class="accent-dot">•</span>
+                <span>INTERNSHIPS</span>
+                <span class="accent-dot">•</span>
+                <span>TECH EXPERTS</span>
+                <span class="accent-dot">•</span>
+                <span>IMICRONS</span>
+                <span class="accent-dot">•</span>
+                <span>CAREERS</span>
+                <span class="accent-dot">•</span>
+                <span>INTERNSHIPS</span>
+                <span class="accent-dot">•</span>
+                <span>TECH EXPERTS</span>
+                <span class="accent-dot">•</span>
+            </div>
+        </div>
+
+        <!-- Stats Section -->
+        <section class="stats-section script-reveal" id="stats">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-card fade-up">
+                        <div class="stat-label">[01] Students</div>
+                        <div class="stat-value">500<span class="text-accent">+</span></div>
+                        <div class="stat-desc">Students Trained</div>
+                    </div>
+                    <div class="stat-card fade-up">
+                        <div class="stat-label">[02] Work</div>
+                        <div class="stat-value">50<span class="text-accent">+</span></div>
+                        <div class="stat-desc">Industry Projects</div>
+                    </div>
+                    <div class="stat-card fade-up">
+                        <div class="stat-label">[03] Results</div>
+                        <div class="stat-value">95<span class="text-accent">+</span></div>
+                        <div class="stat-desc">Placement Rate %</div>
+                    </div>
+                    <div class="stat-card fade-up">
+                        <div class="stat-label">[04] Scope</div>
+                        <div class="stat-value">12<span class="text-accent">+</span></div>
+                        <div class="stat-desc">Domains Offered</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Programs (Domains) Section -->
+        <section class="programs-section script-reveal" id="programs">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <div class="badge"><span class="dot"></span> Our Programs</div>
+                    <h2 class="section-title">Internship Domains.</h2>
+                    <p class="section-desc">Choose your path and master in-demand technologies with hands-on training.</p>
+                </div>
+
+                <div class="programs-grid">
+                    <!-- 1 -->
+                    <div class="program-card fade-up">
+                        <div class="program-top">
+                            <h3 class="program-title">Full Stack Development</h3>
+                            <div class="program-icon text-accent">↗</div>
+                        </div>
+                        <p class="program-desc">Master frontend & backend with Python, Java, or MERN stack for complete web mastery.</p>
+                        <div class="program-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Java</span>
+                            <span class="tag">MERN</span>
+                        </div>
+                    </div>
+
+                    <!-- 2 -->
+                    <div class="program-card fade-up delay-1">
+                        <div class="program-top">
+                            <h3 class="program-title">Data Science & Analytics</h3>
+                            <div class="program-icon text-accent">↗</div>
+                        </div>
+                        <p class="program-desc">Extract insights from data using Python, Pandas, NumPy, and advanced visualization tools.</p>
+                        <div class="program-tags">
+                            <span class="tag">Pandas</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">Viz</span>
+                        </div>
+                    </div>
+
+                    <!-- 3 -->
+                    <div class="program-card fade-up delay-2">
+                        <div class="program-top">
+                            <h3 class="program-title">Cloud Computing</h3>
+                            <div class="program-icon text-accent">↗</div>
+                        </div>
+                        <p class="program-desc">Deploy and manage scalable applications on AWS, Azure, or Google Cloud Platform.</p>
+                        <div class="program-tags">
+                            <span class="tag">AWS</span>
+                            <span class="tag">Azure</span>
+                            <span class="tag">GCP</span>
+                        </div>
+                    </div>
+
+                    <!-- 4 -->
+                    <div class="program-card fade-up">
+                        <div class="program-top">
+                            <h3 class="program-title">Cyber Security</h3>
+                            <div class="program-icon text-accent">↗</div>
+                        </div>
+                        <p class="program-desc">Protect systems from cyber threats. Learn ethical hacking, network security, and defense.</p>
+                        <div class="program-tags">
+                            <span class="tag">Hacking</span>
+                            <span class="tag">Network</span>
+                            <span class="tag">Security</span>
+                        </div>
+                    </div>
+
+                    <!-- 5 -->
+                    <div class="program-card fade-up delay-1">
+                        <div class="program-top">
+                            <h3 class="program-title">AI & Machine Learning</h3>
+                            <div class="program-icon text-accent">↗</div>
+                        </div>
+                        <p class="program-desc">Build intelligent systems with neural networks, deep learning, NLP, and TensorFlow.</p>
+                        <div class="program-tags">
+                            <span class="tag">ML</span>
+                            <span class="tag">NLP</span>
+                            <span class="tag">Deep Learning</span>
+                        </div>
+                    </div>
+
+                    <!-- 6 -->
+                    <div class="program-card fade-up delay-2">
+                        <div class="program-top">
+                            <h3 class="program-title">DevOps Engineering</h3>
+                            <div class="program-icon text-accent">↗</div>
+                        </div>
+                        <p class="program-desc">Streamline development with CI/CD pipelines, Docker, Kubernetes, and automation tools.</p>
+                        <div class="program-tags">
+                            <span class="tag">Docker</span>
+                            <span class="tag">Kubernetes</span>
+                            <span class="tag">CI/CD</span>
+                        </div>
+                    </div>
+
+                    <!-- 7 -->
+                    <div class="program-card fade-up">
+                        <div class="program-top">
+                            <h3 class="program-title">Mobile App Dev</h3>
+                            <div class="program-icon text-accent">↗</div>
+                        </div>
+                        <p class="program-desc">Create powerful mobile apps for Android and iOS using Flutter, React Native, or Native.</p>
+                        <div class="program-tags">
+                            <span class="tag">Android</span>
+                            <span class="tag">iOS</span>
+                            <span class="tag">Flutter</span>
+                        </div>
+                    </div>
+
+                    <!-- 8 -->
+                    <div class="program-card fade-up delay-1">
+                        <div class="program-top">
+                            <h3 class="program-title">UI/UX Design</h3>
+                            <div class="program-icon text-accent">↗</div>
+                        </div>
+                        <p class="program-desc">Design intuitive, beautiful user interfaces and experiences with Figma and Adobe XD.</p>
+                        <div class="program-tags">
+                            <span class="tag">Figma</span>
+                            <span class="tag">Design</span>
+                            <span class="tag">Wireframe</span>
+                        </div>
+                    </div>
+
+                    <!-- 9 -->
+                    <div class="program-card fade-up delay-2">
+                        <div class="program-top">
+                            <h3 class="program-title">Software Testing</h3>
+                            <div class="program-icon text-accent">↗</div>
+                        </div>
+                        <p class="program-desc">Ensure software quality through manual and automated testing using Selenium and JUnit.</p>
+                        <div class="program-tags">
+                            <span class="tag">Selenium</span>
+                            <span class="tag">Automation</span>
+                            <span class="tag">QA</span>
+                        </div>
+                    </div>
+
+                    <!-- 10 -->
+                    <div class="program-card fade-up">
+                        <div class="program-top">
+                            <h3 class="program-title">Blockchain Technology</h3>
+                            <div class="program-icon text-accent">↗</div>
+                        </div>
+                        <p class="program-desc">Understand decentralized apps, smart contracts, Ethereum, and cryptocurrency fundamentals.</p>
+                        <div class="program-tags">
+                            <span class="tag">Crypto</span>
+                            <span class="tag">Ethereum</span>
+                            <span class="tag">Web3</span>
+                        </div>
+                    </div>
+
+                    <!-- 11 -->
+                    <div class="program-card fade-up delay-1">
+                        <div class="program-top">
+                            <h3 class="program-title">Internet of Things</h3>
+                            <div class="program-icon text-accent">↗</div>
+                        </div>
+                        <p class="program-desc">Connect physical devices to the internet. Learn sensors, Arduino, Raspberry Pi, and embedded systems.</p>
+                        <div class="program-tags">
+                            <span class="tag">Sensors</span>
+                            <span class="tag">Arduino</span>
+                            <span class="tag">Hardware</span>
+                        </div>
+                    </div>
+
+                    <!-- 12 -->
+                    <div class="program-card fade-up delay-2">
+                        <div class="program-top">
+                            <h3 class="program-title">RPA Automation</h3>
+                            <div class="program-icon text-accent">↗</div>
+                        </div>
+                        <p class="program-desc">Automate repetitive business processes using cutting-edge RPA tools like UiPath and Blue Prism.</p>
+                        <div class="program-tags">
+                            <span class="tag">UiPath</span>
+                            <span class="tag">Automation</span>
+                            <span class="tag">Bots</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us (Interactive forma-studio style) -->
+        <section class="features-section bg-secondary script-reveal" id="why-us">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <div class="badge"><span class="dot"></span> Why Choose Us</div>
+                    <h2 class="section-title">Why Join imicrons?</h2>
+                    <p class="section-desc">Get industry-ready with our comprehensive training program.</p>
+                </div>
+
+                <div class="features-interactive-wrapper fade-up">
+                    <!-- Left: Fixed Image Preview Box -->
+                    <div class="features-preview-box desktop-only">
+                        <div class="features-preview-holder">
+                            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80&w=800" class="features-preview-img active" id="feat-img-01" alt="Practical Training">
+                            <img src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&q=80&w=800" class="features-preview-img" id="feat-img-02" alt="Resume Building">
+                            <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&q=80&w=800" class="features-preview-img" id="feat-img-03" alt="Offer Letter">
+                            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=800" class="features-preview-img" id="feat-img-04" alt="Real Projects">
+                            <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&q=80&w=800" class="features-preview-img" id="feat-img-05" alt="Interview Prep">
+                            <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&q=80&w=800" class="features-preview-img" id="feat-img-06" alt="Job Support">
+                        </div>
+                    </div>
+
+                    <!-- Right: Large Typography Interactive List -->
+                    <div class="features-list-interactive">
+                        
+                        <div class="feature-interact-row" data-target="feat-img-01">
+                            <div class="feat-num">01</div>
+                            <div class="feat-content">
+                                <h3 class="feat-title">100% Practical Training</h3>
+                                <div class="feat-desc-wrap">
+                                    <p class="feat-desc">Hands-on coding from day one. Learn by building real applications, not theory-heavy lectures.</p>
+                                </div>
+                            </div>
+                            <div class="feat-plus">+</div>
+                        </div>
+
+                        <div class="feature-interact-row" data-target="feat-img-02">
+                            <div class="feat-num">02</div>
+                            <div class="feat-content">
+                                <h3 class="feat-title">Resume & Portfolio</h3>
+                                <div class="feat-desc-wrap">
+                                    <p class="feat-desc">Create an impressive portfolio with projects that showcase your skills to recruiters.</p>
+                                </div>
+                            </div>
+                            <div class="feat-plus">+</div>
+                        </div>
+
+                        <div class="feature-interact-row" data-target="feat-img-03">
+                            <div class="feat-num">03</div>
+                            <div class="feat-content">
+                                <h3 class="feat-title">Offer Letter & Certs</h3>
+                                <div class="feat-desc-wrap">
+                                    <p class="feat-desc">Receive an official internship offer letter and industry-recognized completion certificate.</p>
+                                </div>
+                            </div>
+                            <div class="feat-plus">+</div>
+                        </div>
+
+                        <div class="feature-interact-row" data-target="feat-img-04">
+                            <div class="feat-num">04</div>
+                            <div class="feat-content">
+                                <h3 class="feat-title">Real Industry Projects</h3>
+                                <div class="feat-desc-wrap">
+                                    <p class="feat-desc">Work on live projects that solve real-world business problems, not toy exercises.</p>
+                                </div>
+                            </div>
+                            <div class="feat-plus">+</div>
+                        </div>
+
+                        <div class="feature-interact-row" data-target="feat-img-05">
+                            <div class="feat-num">05</div>
+                            <div class="feat-content">
+                                <h3 class="feat-title">Interview Prep</h3>
+                                <div class="feat-desc-wrap">
+                                    <p class="feat-desc">Mock interviews, aptitude training, and technical interview prep to land your first job.</p>
+                                </div>
+                            </div>
+                            <div class="feat-plus">+</div>
+                        </div>
+
+                        <div class="feature-interact-row" data-target="feat-img-06">
+                            <div class="feat-num">06</div>
+                            <div class="feat-content">
+                                <h3 class="feat-title">Job Assistance</h3>
+                                <div class="feat-desc-wrap">
+                                    <p class="feat-desc">Get connected with our hiring partners for job opportunities after completion.</p>
+                                </div>
+                            </div>
+                            <div class="feat-plus">+</div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials-section script-reveal" id="reviews">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <div class="badge"><span class="dot"></span> Student Reviews</div>
+                    <h2 class="section-title">What Our<br>Students Say.</h2>
+                    <p class="section-desc">Real stories from students who transformed their careers with us.</p>
+                </div>
+
+                <div class="reviews-grid">
+                    <div class="review-card fade-up">
+                        <p class="review-quote">"The Python Full Stack program at imicrons completely changed my career trajectory. The hands-on projects gave me the confidence I needed to crack my first tech interview. Highly recommended!"</p>
+                        <div class="review-author">
+                            <div class="author-avatar bg-accent">AK</div>
+                            <div class="author-info">
+                                <strong>Arun Kumar</strong>
+                                <span>Python Developer — Infosys</span>
+                                <span class="text-accent" style="margin-top: 5px; font-size: 1.1rem;">★★★★★</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card fade-up delay-1">
+                        <p class="review-quote">"I joined with zero coding knowledge and within 4 months, I had built 3 real projects and landed an internship at a startup. The mentors here are incredibly supportive and patient."</p>
+                        <div class="review-author">
+                            <div class="author-avatar bg-dark">PS</div>
+                            <div class="author-info">
+                                <strong>Priya Sharma</strong>
+                                <span>Web Developer — TCS</span>
+                                <span class="text-accent" style="margin-top: 5px; font-size: 1.1rem;">★★★★★</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card fade-up delay-2">
+                        <p class="review-quote">"The AI & Data Science program was dense, rigorous, and exactly what I needed. The interview prep sessions and portfolio building helped me stand out among hundreds of applicants."</p>
+                        <div class="review-author">
+                            <div class="author-avatar" style="background:#333; color:#fff;">RV</div>
+                            <div class="author-info">
+                                <strong>Rajesh Venkat</strong>
+                                <span>Data Analyst — Wipro</span>
+                                <span class="text-accent" style="margin-top: 5px; font-size: 1.1rem;">★★★★★</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Registration -->
+        <section class="register-section script-reveal" id="register">
+            <div class="container">
+                <div class="register-wrapper fade-up">
+                    <div class="register-content">
+                        <div class="badge text-white" style="border-color: rgba(255,255,255,0.2);"><span class="dot"></span> Get Started</div>
+                        <h2 class="section-title text-white">Register Now.</h2>
+                        <p class="section-desc text-white-muted">Take the first step towards your dream tech career.</p>
+                    </div>
+                    <div class="register-form-box">
+                        <form id="registration-form" class="form-grid">
+                            <div class="form-group">
+                                <label for="fullName">Full Name *</label>
+                                <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+                                <span class="error-msg" id="fullName-error"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="collegeName">College Name *</label>
+                                <input type="text" id="collegeName" name="collegeName" placeholder="Enter your college name" required>
+                                <span class="error-msg" id="collegeName-error"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="yearOfStudy">Year of Study *</label>
+                                <div class="select-wrapper">
+                                    <select id="yearOfStudy" name="yearOfStudy" required>
+                                        <option value="">Select Year</option>
+                                        <option value="1st Year">1st Year</option>
+                                        <option value="2nd Year">2nd Year</option>
+                                        <option value="3rd Year">3rd Year</option>
+                                        <option value="4th Year">4th Year</option>
+                                        <option value="Graduated">Graduated</option>
+                                    </select>
+                                </div>
+                                <span class="error-msg" id="yearOfStudy-error"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="course">Select Course *</label>
+                                <div class="select-wrapper">
+                                    <select id="course" name="course" required>
+                                        <option value="">Select Course</option>
+                                        <option value="Full Stack Development">Full Stack Development</option>
+                                        <option value="Data Science & Analytics">Data Science & Analytics</option>
+                                        <option value="Cloud Computing">Cloud Computing</option>
+                                        <option value="Cyber Security">Cyber Security</option>
+                                        <option value="AI & Machine Learning">AI & Machine Learning</option>
+                                        <option value="DevOps Engineering">DevOps Engineering</option>
+                                        <option value="Mobile App Dev">Mobile App Dev</option>
+                                        <option value="UI/UX Design">UI/UX Design</option>
+                                        <option value="Software Testing">Software Testing</option>
+                                        <option value="Blockchain Technology">Blockchain Technology</option>
+                                        <option value="Internet of Things">Internet of Things</option>
+                                        <option value="RPA Automation">RPA Automation</option>
+                                    </select>
+                                </div>
+                                <span class="error-msg" id="course-error"></span>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="whatsappNumber">WhatsApp Number *</label>
+                                <input type="tel" id="whatsappNumber" name="whatsappNumber" placeholder="Enter your 10-digit WhatsApp number" required>
+                                <span class="error-msg" id="whatsappNumber-error"></span>
+                            </div>
+                            <button type="submit" class="btn btn-accent full-width">Submit via WhatsApp <span class="arrow">↗</span></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="brand">imicrons.</a>
+                    <p class="brand-desc">Empowering the next generation of tech professionals with industry-ready skills and real-world experience.</p>
+                </div>
+                
+                <div class="footer-links-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#programs">Internship Domains</a></li>
+                        <li><a href="#why-us">Why Us</a></li>
+                        <li><a href="#reviews">Student Reviews</a></li>
+                        <li><a href="#register">Register</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact-col">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><a href="tel:+919524888294">+91 9524888294</a></li>
+                        <li>Krishnankovil, Tamil Nadu</li>
+                    </ul>
+                </div>
+
+                <div class="footer-map-col">
+                    <h4>Location</h4>
+                    <div class="map-box">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15759.889547447396!2d77.68!3d9.35!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b06cf5da21be4d1%3A0x7b8b87a8f9b8f8f8!2sKrishnankovil%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1600000000000!5m2!1sen!2sin"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 imicrons. All rights reserved. | Empowering Future Tech Leaders</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
